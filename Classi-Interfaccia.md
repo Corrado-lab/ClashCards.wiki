@@ -18,10 +18,10 @@ Questo package custodisce lo stato dei personaggi e le regole matematiche dei co
 * **Responsabilità:** Base per tutti i mostri del gioco. Introduce la ricompensa in esperienza (XP) rilasciata alla morte e definisce il metodo astratto `takeTurn`, obbligando i nemici concreti a implementare la propria IA.
 
 ### `Golem` *(Classe Concreta)*
-* **Responsabilità:** Nemico di tipo "Tank" (alti HP, basso danno). Implementa un'**Intelligenza Artificiale ciclica (Cooldown)**: alterna attacchi normali a un colpo speciale con danno triplicato seguendo una cadenza di turni prevedibile.
+* **Responsabilità:** Implementa un'**Intelligenza Artificiale ciclica (Cooldown)**: alterna attacchi normali a un colpo speciale con danno triplicato seguendo una cadenza di turni prevedibile.
 
 ### `Witch` *(Classe Concreta)*
-* **Responsabilità:** Nemico di tipo strategico. Implementa un'**Intelligenza Artificiale reattiva**: monitora la propria salute e, in fin di vita, attiva un evento unico in cui si cura sacrificando permanentemente una parte del proprio danno base.
+* **Responsabilità:** Implementa un'**Intelligenza Artificiale reattiva**: monitora la propria salute e, in fin di vita, attiva un evento unico in cui si cura sacrificando permanentemente una parte del proprio danno base.
 
 ### `Yeti` *(Classe Concreta)*
 * **Responsabilità:** Implementa un'**Intelligenza Artificiale probabilistica**: ad ogni turno calcola tramite `Math.random` la probabilità di entrare in uno stato di "furia" e sferrare un doppio colpo critico casuale.
