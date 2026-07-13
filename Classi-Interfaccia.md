@@ -4,7 +4,7 @@ Di seguito viene mappata la struttura interna del codice di *ClashCards*, organi
 
 ---
 
-## Package: `model.entity` (Logica di Gioco e Dominio)
+## Package: `model` (Logica di Gioco e Dominio)
 
 Questo package custodisce lo stato dei personaggi e le regole matematiche dei combattimenti.
 
@@ -56,7 +56,7 @@ Isola il motore di gioco dalle logiche di lettura e scrittura su file esterni.
 ### `EnemyTypeAdapter` *(Classe Concreta)*
 * **Responsabilità:** Componente di estensione personalizzato per Gson. Risolve il problema del **polimorfismo durante la serializzazione JSON**: assicura che quando il gioco viene salvato, il tipo specifico di nemico (`Golem`, `Witch` o `Yeti`) venga annotato nel file e, in fase di caricamento, venga ricostruito con la sua esatta sottoclasse e la rispettiva Intelligenza Artificiale, evitando la perdita di informazioni dovuta all'astrazione della classe base `Enemy`.
 
-## Package: `view` (Finestre Principali)
+## Package: `view.window` (Finestre Principali)
 
 ### `StartWindow` *(Classe Concreta)*
 * **Responsabilità:** Finestra di ingresso al gioco. Gestisce l'acquisizione del nome utente per le nuove partite e comunica con la persistenza per verificare l'esistenza di salvataggi precedenti, permettendo il ripristino della sessione.
@@ -66,7 +66,7 @@ Isola il motore di gioco dalle logiche di lettura e scrittura su file esterni.
 
 ---
 
-## Package: `view.panel` (Componenti Grafici Modulari)
+## Package: `view.panels` (Componenti Grafici Modulari)
 
 ### `PlayerPanel` *(Classe Concreta)*
 * **Responsabilità:** Pannello grafico (card) interamente dedicato alla rappresentazione visiva dell'eroe.
