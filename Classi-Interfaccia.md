@@ -66,7 +66,7 @@ Isola il motore di gioco dalle logiche di lettura e scrittura su file esterni.
 
 ---
 
-## Package: `view.panels` (Componenti Grafici Modulari)
+## Package: `view.panels` (Componenti Grafici)
 
 ### `PlayerPanel` *(Classe Concreta)*
 * **Responsabilità:** Pannello grafico (card) interamente dedicato alla rappresentazione visiva dell'eroe.
