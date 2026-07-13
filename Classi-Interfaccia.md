@@ -33,7 +33,7 @@ Questo package custodisce lo stato dei personaggi e le regole matematiche dei co
 Questo package orchestra gli eventi e fa da ponte tra i dati e l'interfaccia.
 
 ### `BattleController` *(Classe Concreta)*
-* **Responsabilità:** Arbitro del singolo scontro. Gestisce l'alternanza dei turni tra `Player` ed `Enemy`, esegue i comandi di attacco/abilità inviati dall'utente, innesca l'azione automatica del mostro e decreta la vittoria o la sconfitta.
+* **Responsabilità:** Arbitro del singolo scontro. Gestisce l'alternanza dei turni tra `Player` ed `Enemy`, esegue i comandi di attacco/abilità inviati dall'utente, innesca l'azione automatica del mostro e decreta la vittoria o la sconfitta del singolo scontro.
 
 ### `GameController` *(Classe Concreta)*
 * **Responsabilità:** Gestisce il ciclo globale della partita. Inizializza l'eroe, tiene traccia dello stage attuale, richiede la generazione del nemico corretto in base a questo e rileva la vittoria finale del gioco.
