@@ -12,7 +12,7 @@ Questo package custodisce lo stato dei personaggi e le regole matematiche dei co
 * **Responsabilità:** Entità base del gioco. Centralizza lo stato condiviso (nome, HP correnti/massimi, danno base) e i metodi core di combattimento (`attack`, `takeDamage`, `heal`), integrando controlli di sicurezza per impedire valori negativi o azioni da defunti. Impone il metodo astratto `useAbility`.
 
 ### `Player` *(Classe Concreta)*
-* **Responsabilità:** Modella il protagonista (*Warden*). Gestisce la progressione (livelli ed esperienza) e implementa un'abilità, che prepara il personaggio a raddoppiare il danno del proprio attacco.
+* **Responsabilità:** Modella il protagonista (*Warden*). Gestisce la progressione (livelli ed esperienza) e implementa un'abilità che prepara il personaggio a raddoppiare il danno del proprio attacco.
 
 ### `Enemy` *(Classe Astratta)*
 * **Responsabilità:** Base per tutti i mostri del gioco. Introduce la ricompensa in esperienza (XP) rilasciata alla morte e definisce il metodo astratto `takeTurn`, obbligando i nemici concreti a implementare la propria IA.
