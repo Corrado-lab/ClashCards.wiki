@@ -56,6 +56,8 @@ Isola il motore di gioco dalle logiche di lettura e scrittura su file esterni.
 ### `EnemyTypeAdapter` *(Classe Concreta)*
 * **Responsabilità:** Componente di estensione personalizzato per Gson. Risolve il problema del **polimorfismo durante la serializzazione JSON**: assicura che quando il gioco viene salvato, il tipo specifico di nemico (`Golem`, `Witch` o `Yeti`) venga annotato nel file e, in fase di caricamento, venga ricostruito con la sua esatta sottoclasse e la rispettiva Intelligenza Artificiale, evitando la perdita di informazioni dovuta all'astrazione della classe base `Enemy`.
 
+---
+
 ## Package: `view.window` (Finestre Principali)
 
 ### `StartWindow` *(Classe Concreta)*
@@ -63,8 +65,6 @@ Isola il motore di gioco dalle logiche di lettura e scrittura su file esterni.
 
 ### `MainWindow` *(Classe Concreta)*
 * **Responsabilità:** Schermata principale dell'arena di combattimento. Gestisce il layout complessivo della UI.
-
----
 
 ## Package: `view.panels` (Componenti Grafici)
 
